@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Translator Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>🌍 Translator Pro</h2>
+
+    <!-- INPUT -->
+    <textarea id="inputText" placeholder="Enter text..."></textarea>
+
+    <div class="actions">
+        <button onclick="copyInput()">📋 Copy Input</button>
+        <button onclick="speakInput()">🔊 Speak Input</button>
+    </div>
+
+    <!-- LANG -->
+    <div class="row">
+        <select id="fromLang"></select>
+        <select id="toLang"></select>
+    </div>
+
+    <button onclick="translateText()">Translate</button>
+
+    <!-- OUTPUT -->
+    <textarea id="outputText" placeholder="Translated text..."></textarea>
+
+    <div class="actions">
+        <button onclick="copyOutput()">📋 Copy Output</button>
+        <button onclick="speakOutput()">🔊 Speak Output</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
